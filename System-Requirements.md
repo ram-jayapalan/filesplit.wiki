@@ -1,3 +1,3 @@
-Operating System: Windows/Linux/Mac
+**Operating System**: Windows/Linux/Mac
 
-Python version: 2.7 and above (Python 3 recommended)
+**Python version**: 3.x.x
